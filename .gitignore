@@ -1,0 +1,43 @@
+# Dependencies
+**/node_modules/
+
+# Environment and secrets
+**/.env
+**/.env.*
+**/*.secret
+**/*.key
+**/*.pem
+
+# Build and runtime outputs
+**/dist/
+**/coverage/
+backend/generated/
+backend/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python artifacts
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+**/.mypy_cache/
+
+# Local data artifacts
+sample_data/*.xlsx
+sample_data/*.xls
+sample_data/*.csv
+
+# Databases and dumps
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/*.dump
+**/*.bak
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
